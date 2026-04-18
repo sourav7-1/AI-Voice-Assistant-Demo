@@ -1,0 +1,7 @@
+SpeechRecognition
+pyttsx3
+gtts
+openai
+pyautogui
+requests
+PyAudio
